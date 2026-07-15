@@ -1,0 +1,87 @@
+\newpage
+\section{Material Strength}
+\begin{justify}
+The material properties utilized in the structural analysis were based on actual non-destructive test results, adhering to the guidelines provided in ASCE 41 for a conservative and reliable assessment. 
+\end{justify}
+
+\subsection{Concrete}
+\begin{justify}
+The adopted concrete strengths for both the beam and column elements are summarized in Tables \ref{table-existing-material-strength} and \ref{table-actual-material-steel} for the existing elements, respectively.
+\end{justify}
+
+\begin{table}[ht]
+\centering
+\caption{Concrete Strength of Existing Elements}
+\begin{tabular}{ll}
+\hline
+Description & Model Value \\
+\hline
+Beam   & 17.24 MPa%
+\setcounter{footnote}{0}%
+\tablefootnote{The lower-bound compressive strength of structural concrete per FEMA was adopted as the representative strength for conservative purposes.} \\
+Column & 17.24 MPa%
+\setcounter{footnote}{1}%
+\tablefootnote{Same note as \textit{1}.} \\
+\hline
+\end{tabular}
+\label{table-existing-material-strength}
+\end{table}
+
+
+
+
+\subsection{Steel}
+\begin{justify}
+Table \ref{table-actual-material-steel} details the yield strength of the steel members. The model value was adjusted to ensure a conservative approach to structural modeling.
+\end{justify}
+
+
+\begin{table}[!h]
+\begin{center}
+\caption{Reinforcing Steel Strength of Existing Elements}
+\begin{tabular}{c c c} 
+ \hline
+ Description & Model Value \\
+ % \hline
+ \hline
+ Reinforcement Steel & 276 MPa%  \\
+ \setcounter{footnote}{2}%
+ % \tablefootnote{Same note as \textit{1}.}
+ \\
+\hline
+\end{tabular}
+\label{table-actual-material-steel}
+\end{center}
+\end{table}
+
+% \begin{table}[!h]
+% \begin{center}
+% \caption{Structural Steel Strength of Existing Elements}
+% \begin{tabular}{c c c} 
+%  \hline
+%  Description & Model Value & Remarks\\
+%  % \hline
+%  \hline
+% Structural Steel & 248 MPa & Assumed \\
+% \hline
+% \end{tabular}
+% \label{table-actual-material-steel}
+% \end{center}
+% \end{table}
+
+\begin{table}[!h]
+\captionsetup{justification=centering}
+\caption{Moment of Inertia and Cross-Sectional Area Permitted for Elastic Analysis at Factored Load Level}
+\label{tab:section-properties}
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ccccc}
+\hline
+Member Description & Sections & Element type & Moment of Inertia & Reference \\
+\hline
+RC Columns & Rectangular Section & Column & 0.70$ I_g $ & Table 406.6.3.1.1(a), NSCP 2015 \\
+RC Girders & Rectangular Section & Beam   & 0.35$ I_g $ & Table 406.6.3.1.1(a), NSCP 2015 \\
+RC Beams   & Rectangular Section & Beam   & 0.35$ I_g $ & Table 406.6.3.1.1(a), NSCP 2015 \\
+\hline
+\end{tabular}}
+\end{table}

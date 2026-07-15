@@ -1,0 +1,668 @@
+
+\newpage
+\section{Loading Criteria}
+
+This section describes the loading carried by the structure, as incorporated into the structural model, based on the building's current occupancy as reflection on the architectural plans.
+
+\subsection{Dead Load}
+\begin{justify}
+    All the gravity loads are based on Table 204-1 of NSCP 2015.
+\end{justify}
+
+
+\begin{table}[!h]
+\begin{center}
+\caption{Material Densities}
+\begin{tabular}{l c c} 
+\hline
+Material & Density $(kN/m^3)$ & Reference Standards \\
+\hline
+Concrete weight	& 24.00 & Table 204-1, NSCP 2015 \\
+Structural Steel	& 77.00 &  Table 205-1, NSCP 2015 \\
+% Wood & 8.8\tablefootnote{For conservative purposes, the highest relative density of wood provided in NSCP 2015 was used} & NSCP 2015\\
+% Soil weight	& 18.00 & NSCP 2015\\
+\hline
+\end{tabular}
+\label{material densities}
+\end{center}
+\end{table}
+
+\begin{justify}
+Table \ref{self-weight-loads} provides a detailed breakdown of self-weight dead loads for various components such as floor finishes, ceiling systems, roofing, and partitions, based on standard values specified by Jollibee.
+\end{justify}
+
+\begin{table}[!h]
+\begin{center}
+\caption{Self Weight Loads}
+\begin{tabular}{l c c} 
+\hline
+Component & Load ($kPa$) & Reference \\
+\hline
+Tiles Floor Finish with 25mm Topping & 1.10 & ASCE / NSCP / IBC\\
+Mechanical Duct Allowance in Ceiling & 0.20 & ASCE / NSCP / IBC\\
+Steel Channel Ceiling System & 0.10& ASCE / NSCP / IBC \\
+Gypsum Board Ceiling Finish (15mm) & 0.12 & ASCE / NSCP / IBC\\
+Roof Waterproofing (Liquid) & 0.05 & ASCE / NSCP / IBC\\
+P.E. Foam for Roof Insulation & 0.18 & ASCE / NSCP / IBC\\
+GI Roofing Sheets & 1.00 & ASCE / NSCP / IBC\\
+% Solar Panel & 0.20 & JFC Standards \\
+Movable Partitions & 1.00 & ASCE / NSCP / IBC\\
+% Cast-in-place Concrete Slab (200mm thk) & 4.8 & ASCE / NSCP / IBC\\
+Cast-in-place Concrete Slab (150mm thk) & 3.58 & NSCP 2015 \\
+Cast-in-place Concrete Slab (125mm thk) & 2.36 & NSCP 2015 \\
+% Cast-in-place Concrete Slab (250mm thk) & 5.30 & NSCP 2015 \\
+\hline
+\end{tabular}
+\label{self-weight-loads}
+\end{center}
+\end{table}
+
+
+\begin{justify}
+Table \ref{area-dead-loads} summarizes the area dead loads applied in the structural model for different occupancy types.
+\end{justify}
+
+
+\begin{table}[!h]
+\begin{center}
+\caption{Area Dead Loads}
+\begin{tabular}{l c c c} 
+\hline
+Occupancy & Load ($kPa$) & Color Hatch & Reference \\
+\hline
+Commercial & 2.52 & Green & ASCE / NSCP / IBC\\
+Deck without Genset & 1.75 & Red & ASCE / NSCP / IBC\\
+% Deck with Genset & 5.30 & Purple & JFC Standards\\
+% Heavy Equipment or Storage & 2.75 & Pink & ASCE / NSCP / IBC\\
+Roofing & 1.40 & Blue
+& ASCE / NSCP / IBC\\
+% Roof with Solar & 1.40 & JFC Standards\\
+\hline
+\end{tabular}
+\label{area-dead-loads}
+\end{center}
+\end{table}
+
+\newpage
+
+
+
+\subsubsection{ Dead Load Mapping}
+\begin{justify}
+    Figure \ref{fig:dead-load-mapping} shows the on-plan superimposed dead load distribution of the  \textbf{\projectname}.
+\end{justify}
+
+\begin{figure}[htbp!]
+\centering
+
+% Row 1
+\begin{subfigure}{0.5\textwidth}
+    \includegraphics[width=\textwidth]{figure/JBK GF LOAD.png}
+    \caption{Ground Floor Plan}
+    \label{fig:ground}
+\end{subfigure}
+\hspace{1cm}
+\begin{subfigure}{0.5\textwidth}
+    \includegraphics[width=\textwidth]{figure/JBK ROOF LOAD.png}
+    \caption{Roof Plan}
+    \label{fig:mezzanine}
+\end{subfigure}
+
+\vspace{0.5cm}
+
+% Row 2
+%\begin{subfigure}{0.45\textwidth}
+     %\includegraphics[width=\textwidth]{figure/SL ROOF JB AC.png}
+     \caption{Roof Plan}
+     \label{fig:roof}
+ %\end{subfigure}
+ %\hspace{1cm}
+% \begin{subfigure}{0.27\textwidth}
+%     \includegraphics[width=\textwidth]{figure/ck carriedo/third-dead.png}
+%     \caption{Third Floor Plan}
+%     \label{fig:third}
+% \end{subfigure}
+
+% \vspace{0.5cm}
+
+% % \newpage
+% % Row 3
+% \begin{subfigure}{0.27\textwidth}
+%     \centering
+%     \includegraphics[width=\textwidth]{figure/ck carriedo/roof-dead.png}
+%     \caption{Roof Plan}
+%     \label{fig:roof}
+% \end{subfigure}
+
+\caption{Dead Load Maps}
+\label{fig:dead-load-mapping}
+\end{figure}
+
+
+
+
+\newpage
+\subsection{Live Load}
+\begin{justify}
+The live loads used in the design are based on the minimum design loads based on different occupancies from NSCP 2015. The live loads are as prescribed in Table \ref{live-loads}.
+\end{justify}
+
+\begin{table}[!h]
+\begin{center}
+\caption{Floor Live Loads}
+\begin{tabular}{l c c c} 
+\hline
+Occupancy & Load ($kPa$) & Color Hatch & Reference  \\
+\hline
+Commercial & 4.80 & Green & ASCE / NSCP / IBC  \\
+Mechanical Deck without Genset & 6.00  & Red & ASCE / NSCP / IBC \\
+% Heavy Equipment or Storage & 12.00 & Pink & ASCE / NSCP / IBC \\
+% Stairs & 4.80 & Blue & ASCE / NSCP / IBC  \\
+% Deck with Genset & 12.00 & Red & ASCE / NSCP / IBC \\
+Roof & 0.60 & Blue & ASCE / NSCP / IBC  \\
+% Stairs & 4.80  & Green  & ASCE / NSCP / IBC\\
+% \textbf{Parking} \\
+\hline
+\end{tabular}
+\label{live-loads}
+\end{center}
+\end{table}
+
+
+% \newpage
+\subsubsection{Live Load Mapping}
+\begin{justify}
+    Figure \ref{fig:live-load-mapping} shows the on-plan live load distribution of the  \textbf{\projectname}.
+\end{justify}
+
+\begin{figure}[htbp!]
+\centering
+
+% Row 1
+\begin{subfigure}{0.417\textwidth}
+    \includegraphics[width=\textwidth]{figure/JBK GF LOAD.png}
+    \caption{Ground Floor Plan}
+    \label{fig:ground}
+\end{subfigure}
+\hspace{1cm}
+\begin{subfigure}{0.45\textwidth}
+    \includegraphics[width=\textwidth]{figure/JBK ROOF LOAD.png}
+    \caption{Roof Plan}
+    \label{fig:mezzanine}
+\end{subfigure}
+
+\vspace{0.5cm}
+
+%Row 2
+%\begin{subfigure}{0.33\textwidth}
+%\includegraphics[width=\textwidth]{figure/SL ROOF JB AC.png}
+     \caption{Roof Plan}
+     \label{fig:Roof}
+ %\end{subfigure}
+ \hspace{1cm}
+% \begin{subfigure}{0.29\textwidth}
+%     \includegraphics[width=\textwidth]{figure/ck carriedo/third-live.png}
+%     \caption{Third Floor Plan}
+%     \label{fig:third}
+% \end{subfigure}
+
+% \vspace{0.5cm}
+
+% % \newpage
+% % Row 3
+% \begin{subfigure}{0.29\textwidth}
+%     \centering
+%     \includegraphics[width=\textwidth]{figure/ck carriedo/roof-live.png}
+%     \caption{Roof Plan}
+%     \label{fig:roof}
+% \end{subfigure}
+
+\caption{Live Load Maps}
+\label{fig:live-load-mapping}
+\end{figure}
+
+
+
+
+\newpage
+\subsection{Seismic Load}
+The earthquake loads for the structure shall be computed using the code base design required by NSCP 2015. The parameters are given as shown in Table \ref{table-seismic}:
+
+\begin{table}[!h]
+\begin{center}
+\caption{Static Seismic Load Parameters}
+\begin{tabular}{c c c} 
+ \hline
+ Description & Values & Remarks \\
+ \hline
+  Seismic Importance Factor  & 1.00 &  Table 208-1, NSCP 2015  \\
+  Seismic Zone Factor  & 0.4 &  Table 208-3, NSCP 2015 \\
+ Seismic Source Type  & A & Table 208-4, NSCP 2015  \\
+ Soil Site Class  & $s_{d}$ & Assumed  \\
+ Distance to nearest known active fault  & 31.8 km &  Figure \ref{fig:near-source}  \\
+
+  Near-Source Factor, Na & 1.00 & Table 208-5, NSCP 2015\\
+ Near-Source Factor, Nv & 1.00 & Table 208-6, NSCP 2015\\
+   Seismic Coefficient, Ca & 0.44 & Table 208-7, NSCP 2015\\
+ Seismic Coefficient, Cv & 0.64 & Table 208-8, NSCP 2015\\
+  Response Modification Factor for RC  & 8.5 & Table 208-11A, NSCP 2015\\
+  % Response Modification Factor for Steel  & 8 & Table 208-11B, NSCP 2015\\
+  % Response Modification Factor & 1 & For older structures \\
+ 
+\hline
+\end{tabular}
+\label{table-seismic}
+\end{center}
+\end{table}
+
+\begin{figure}[h]
+\includegraphics[scale=0.4]{figure/JBK Nearest Fault.png}
+\centering
+\caption{Distance of the Project Site from the Nearest Active Fault (from HazardHunterPH)}
+\label{fig:near-source}
+\end{figure}
+
+\newpage
+
+% \subsubsection{Dynamic Case}
+% \begin{flushleft}
+% Design Level Response Spectrum will be used for the seismic forces evaluation. The design level earthquake has an approximate return period of 475 years (10\% probability of exceedance in 50 years) as Shown in Figure \ref{fig:response-spectra}.
+% \end{flushleft}
+           
+            
+
+ 
+         
+%             \begin{figure}[h!]
+%             \centering
+%             \begin{tikzpicture}
+%             \begin{axis}[
+%                 title={Design Response Spectra},
+%                 xlabel={Period (sec)},
+%                 ylabel={Spectral Acceleration (Sa)},
+%                 legend pos=north east,
+%                 ymajorgrids=true,
+%                 grid style=dashed,
+%             ]
+
+%             \addplot[
+%                 color=red,
+%             ]
+%                 coordinates {
+%             (0,0.44) (0.20625,1.1) (0.2234375,1.1) (0.24062500000000003,1.1) (0.2578125,1.1) (0.275,1.1) (0.29218750000000004,1.1) (0.309375,1.1) (0.32656250000000003,1.1) (0.34375000000000006,1.1) (0.3609375,1.1) (0.37812500000000004,1.1) (0.3953125,1.1) (0.4125,1.1) (0.4296875,1.1) (0.446875,1.1) (0.46406250000000004,1.1) (0.48125000000000007,1.1) (0.4984375,1.1) (0.515625,1.1) (0.5328125,1.1) (0.55,1.1) (0.5671875000000001,1.1) (0.5843750000000001,1.1) (0.6015625,1.1) (0.61875,1.1) (0.6359375,1.1) (0.6531250000000001,1.1) (0.6703125000000001,1.1) (0.6875000000000001,1.1) (0.7046875,1.1) (0.721875,1.1) (0.7390625000000001,1.1) (0.7562500000000001,1.1) (0.7734375000000001,1.1) (0.790625,1.1) (0.8078125,1.1) (0.825,1.1) (0.8421875,1.1) (0.859375,1.1) (0.8765625,1.1) (0.89375,1.1) (0.9109375000000001,1.1) (0.9281250000000001,1.1) (0.9453125000000001,1.1) (0.9625000000000001,1.1) (0.9796874999999999,1.1) (0.996875,1.1) (1.0140625,1.0847457627118644) (1.03125,1.0666666666666667) (1.0484375000000001,1.0491803278688525) (1.065625,1.032258064516129) (1.0828125,1.0158730158730158) (1.1,1) (1.1171875,0.9846153846153846) (1.1343750000000001,0.9696969696969697) (1.1515625,0.9552238805970149) (1.1687500000000002,0.9411764705882353) (1.1859374999999999,0.9275362318840581) (1.203125,0.9142857142857144) (1.2203125,0.9014084507042254) (1.2375,0.888888888888889) (1.2546875,0.8767123287671234) (1.271875,0.8648648648648649) (1.2890625,0.8533333333333334) (1.3062500000000001,0.8421052631578947) (1.3234375,0.8311688311688311) (1.3406250000000002,0.8205128205128205) (1.3578125,0.810126582278481) (1.3750000000000002,0.7999999999999999) (1.3921875000000001,0.7901234567901234) (1.409375,0.7804878048780488) (1.4265625,0.7710843373493976) (1.44375,0.761904761904762) (1.4609375,0.7529411764705882) (1.4781250000000001,0.7441860465116279) (1.4953125,0.735632183908046) (1.5125000000000002,0.7272727272727273) (1.5296875,0.7191011235955056) (1.5468750000000002,0.7111111111111111) (1.5640625000000001,0.7032967032967032) (1.58125,0.6956521739130435) (1.5984375000000002,0.6881720430107526) (1.615625,0.6808510638297873) (1.6328125,0.6736842105263159) (1.65,0.6666666666666667) (1.6671875,0.6597938144329897) (1.684375,0.653061224489796) (1.7015625,0.6464646464646465) (1.71875,0.64) (1.7359375000000001,0.6336633663366337) (1.753125,0.6274509803921569) (1.7703125000000002,0.6213592233009708) (1.7875,0.6153846153846154) (1.8046875000000002,0.6095238095238095) (1.8218750000000001,0.6037735849056604) (1.8390625000000003,0.5981308411214953) (1.8562500000000002,0.5925925925925926) (1.8734375000000003,0.5871559633027522) (1.8906250000000002,0.5818181818181818) (1.9078125000000004,0.5765765765765766) (1.9250000000000003,0.5714285714285714) (1.9421875,0.5663716814159293) (1.9593749999999999,0.5614035087719299) (1.9765625,0.5565217391304348) (1.99375,0.5517241379310346) (2.0109375,0.5470085470085471) (2.028125,0.5423728813559322) (2.0453125,0.5378151260504203) (2.0625,0.5333333333333333) (2.0796875,0.5289256198347108) (2.0968750000000003,0.5245901639344263) (2.1140625,0.5203252032520326) (2.13125,0.5161290322580645) (2.1484375,0.512) (2.165625,0.5079365079365079) (2.1828125000000003,0.5039370078740157) (2.2,0.5) (2.2171875,0.49612403100775193) (2.234375,0.4923076923076923) (2.2515625000000004,0.48854961832061067) (2.2687500000000003,0.48484848484848486) (2.2859375,0.48120300751879697) (2.303125,0.47761194029850745) (2.3203125000000004,0.47407407407407404) (2.3375000000000004,0.47058823529411764) (2.3546875000000003,0.46715328467153283) (2.3718749999999997,0.46376811594202905) (2.3890625,0.460431654676259) (2.40625,0.4571428571428572) (2.4234375,0.4539007092198582) (2.440625,0.4507042253521127) (2.4578125,0.4475524475524476) (2.475,0.4444444444444445) (2.4921875,0.44137931034482764) (2.509375,0.4383561643835617) (2.5265625000000003,0.435374149659864) (2.54375,0.43243243243243246) (2.5609375,0.42953020134228187) (2.578125,0.4266666666666667) (2.5953125000000004,0.423841059602649) (2.6125000000000003,0.42105263157894735) (2.6296875,0.41830065359477125) (2.646875,0.41558441558441556) (2.6640625,0.4129032258064516) (2.6812500000000004,0.41025641025641024) (2.6984375000000003,0.4076433121019108) (2.715625,0.4050632911392405) (2.7328125,0.4025157232704402) (2.7500000000000004,0.39999999999999997) (2.7671875000000004,0.39751552795031053) (2.7843750000000003,0.3950617283950617) (2.8015624999999997,0.39263803680981596) (2.81875,0.3902439024390244) (2.8359375,0.38787878787878793) (2.853125,0.3855421686746988) (2.8703125,0.38323353293413176) (2.8875,0.380952380952381) (2.9046875,0.37869822485207105) (2.921875,0.3764705882352941) (2.9390625,0.37426900584795325) (2.9562500000000003,0.37209302325581395) (2.9734375,0.36994219653179194) (2.990625,0.367816091954023) (3.0078125,0.3657142857142857) (3.0250000000000004,0.36363636363636365) (3.0421875000000003,0.3615819209039548) (3.059375,0.3595505617977528) (3.0765625,0.3575418994413408) (3.0937500000000004,0.35555555555555557) (3.1109375000000004,0.35359116022099446) (3.1281250000000003,0.3516483516483516) (3.1453125,0.34972677595628415) (3.1625,0.34782608695652173) (3.1796875000000004,0.3459459459459459) (3.1968750000000004,0.3440860215053763) (3.2140625000000003,0.3422459893048128) (3.23125,0.34042553191489366) (3.2484375,0.33862433862433866) (3.265625,0.33684210526315794) (3.2828125,0.33507853403141363) (3.3,0.33333333333333337) (3.3171875,0.3316062176165803) (3.334375,0.32989690721649484) (3.3515625,0.3282051282051282) (3.36875,0.326530612244898) (3.3859375000000003,0.32487309644670054) (3.403125,0.32323232323232326) (3.4203125,0.32160804020100503) (3.4375,0.32) (3.4546875,0.318407960199005) (3.4718750000000003,0.31683168316831684) (3.4890624999999997,0.3152709359605912) (3.50625,0.3137254901960784) (3.5234375,0.31219512195121957) (3.5406250000000004,0.3106796116504854) (3.5578125,0.3091787439613527) (3.575,0.3076923076923077) (3.5921875,0.30622009569377995) (3.6093750000000004,0.30476190476190473) (3.6265625,0.3033175355450237) (3.6437500000000003,0.3018867924528302) (3.6609375,0.3004694835680751) (3.6781250000000005,0.29906542056074764) (3.6953125,0.29767441860465116) (3.7125000000000004,0.2962962962962963) (3.7296875000000003,0.29493087557603687) (3.7468750000000006,0.2935779816513761) (3.7640625,0.29223744292237447) (3.7812500000000004,0.2909090909090909) (3.7984375,0.2895927601809955) (3.8156250000000007,0.2882882882882883) (3.8328125,0.28699551569506726) (3.8500000000000005,0.2857142857142857) (3.8671875,0.28444444444444444) (3.884375,0.28318584070796465) (3.9015625000000003,0.28193832599118945) (3.9187499999999997,0.28070175438596495) (3.9359375,0.2794759825327511) (3.953125,0.2782608695652174) (3.9703125000000004,0.27705627705627706) (3.9875,0.2758620689655173) (4.0046875,0.27467811158798283) (4.021875,0.27350427350427353) (4.0390625,0.2723404255319149) (4.05625,0.2711864406779661) (4.073437500000001,0.270042194092827) (4.090625,0.26890756302521013) (4.1078125000000005,0.26778242677824265) (4.125,0.26666666666666666) (4.1421875,0.26556016597510373) (4.159375,0.2644628099173554) (4.1765625,0.2633744855967078) (4.1937500000000005,0.26229508196721313) (4.210937500000001,0.26122448979591834) (4.228125,0.2601626016260163) (4.245312500000001,0.2591093117408907) (4.2625,0.25806451612903225) (4.2796875000000005,0.2570281124497992) (4.296875,0.256) (4.3140624999999995,0.25498007968127495) (4.33125,0.25396825396825395) (4.3484375,0.2529644268774704) (4.3656250000000005,0.25196850393700787) (4.3828125,0.25098039215686274) (4.4,0.25) (4.4171875,0.24902723735408563) (4.434375,0.24806201550387597) (4.4515625,0.2471042471042471) (4.46875,0.24615384615384614) (4.4859375,0.24521072796934867) (4.503125000000001,0.24427480916030533) (4.5203125,0.24334600760456276) (4.5375000000000005,0.24242424242424243) (4.5546875,0.24150943396226415) (4.571875,0.24060150375939848) (4.5890625,0.2397003745318352) (4.60625,0.23880597014925373) (4.6234375000000005,0.23791821561338292) (4.640625000000001,0.23703703703703702) (4.6578125,0.23616236162361626) (4.675000000000001,0.23529411764705882) (4.6921875,0.23443223443223443) (4.7093750000000005,0.23357664233576642) (4.7265625,0.23272727272727273) (4.7437499999999995,0.23188405797101452) (4.7609375,0.23104693140794225) (4.778125,0.2302158273381295) (4.7953125000000005,0.22939068100358423) (4.8125,0.2285714285714286) (4.8296875,0.2277580071174377) (4.846875,0.2269503546099291) (4.8640625,0.22614840989399293) (4.88125,0.22535211267605634) (4.8984375,0.22456140350877193) (4.915625,0.2237762237762238) (4.932812500000001,0.2229965156794425) (4.95,0.22222222222222224) (4.9671875000000005,0.22145328719723184) (4.984375,0.22068965517241382) 
+%                 };
+%                 \legend{Jollibee Korea Town}
+                
+%             \end{axis}
+%             \end{tikzpicture}
+%             \caption{Design Response Spectra Plot}
+%             \label{fig:response-spectra}
+%             \end{figure}
+
+\subsubsection{Design Response Spectra}
+\begin{justify}
+The plotted spectrum shown in Figure \ref{fig:rs-nscp2015} demonstrates compliance of the selected ground-motion set with the NSCP 2015 acceptance criterion for time-history analysis. In the figure, the blue curve represents the mean response spectrum of the 7 scaled records, while the red curve represents the required target spectrum equal to 1.4 times the NSCP 2015 design spectrum. The dashed vertical lines define the code-specified verification interval from 0.2T to 1.5T, where T is the fundamental period of the structure. Thus the adopted ground motions are suitable for use in the structural time-history assessment.
+\end{justify}
+
+\begin{figure}[htbp!]
+    \centering
+    \includegraphics[width=0.8\linewidth]{figure/jb-ktown/jb-ktown-nscp-2015.png}
+    \caption{Design Response Spectra}
+    \label{fig:rs-nscp2015}
+\end{figure}
+            
+
+
+\subsubsection{Ground-Motion Time Histories}
+
+\begin{justify}
+    Presented below are the selected and scaled ground-motion time histories adopted for the structural assessment.
+\end{justify}
+
+
+\begin{figure}[htbp!]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/X-1.png}
+        \caption{X-direction}
+        \label{fig:eq1-x}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/y-1.png}
+        \caption{Y-direction}
+        \label{fig:eq1-y}
+    \end{subfigure}
+    \caption{EQ-1}
+    \label{fig:eq1}
+\end{figure}
+
+
+\newpage
+
+\begin{figure}[htbp!]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/X-2.png}
+        \caption{X-direction}
+        \label{fig:eq2-x}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/y-2.png}
+        \caption{Y-direction}
+        \label{fig:eq2-y}
+    \end{subfigure}
+    \caption{EQ-2}
+    \label{fig:eq2}
+\end{figure}
+
+\begin{figure}[htbp!]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/X-3.png}
+        \caption{X-direction}
+        \label{fig:eq3-x}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/y-3.png}
+        \caption{Y-direction}
+        \label{fig:eq3-y}
+    \end{subfigure}
+    \caption{EQ-3}
+    \label{fig:eq3}
+\end{figure}
+
+\begin{figure}[htbp!]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/X-4.png}
+        \caption{X-direction}
+        \label{fig:eq4-x}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/y-4.png}
+        \caption{Y-direction}
+        \label{fig:eq4-y}
+    \end{subfigure}
+    \caption{EQ-4}
+    \label{fig:eq4}
+\end{figure}
+
+\newpage
+
+
+
+\begin{figure}[htbp!]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/X-5.png}
+        \caption{X-direction}
+        \label{fig:eq5-x}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/y-5.png}
+        \caption{Y-direction}
+        \label{fig:eq5-y}
+    \end{subfigure}
+    \caption{EQ-5}
+    \label{fig:eq5}
+\end{figure}
+
+\begin{figure}[htbp!]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/X-6.png}
+        \caption{X-direction}
+        \label{fig:eq6-x}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/y-6.png}
+        \caption{Y-direction}
+        \label{fig:eq6-y}
+    \end{subfigure}
+    \caption{EQ-6}
+    \label{fig:eq6}
+\end{figure}
+
+\begin{figure}[htbp!]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/X-7.png}
+        \caption{X-direction}
+        \label{fig:eq7-x}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/jb-ktown/y-7.png}
+        \caption{Y-direction}
+        \label{fig:eq7-y}
+    \end{subfigure}
+    \caption{EQ-7}
+    \label{fig:eq7}
+\end{figure}
+            
+
+\newpage
+\subsection{Wind Load}
+\begin{flushleft}
+The wind loads of the structure are determined according to NSCP 2015 Section 207.
+\end{flushleft}
+
+\begin{table}[!h]
+\begin{center}
+\begin{tabular}{c c c} 
+\hline
+Description & Values & Remarks\\
+\hline
+Design Wind Speed for Store, V  & 270 kph (75 m/s) & JFC Standards\\
+% Design Wind Speed for Store, V  & 290 kph (80.56 m/s) & JFC Standards\\
+Occupancy Category  & IV &  Table 103-1, NSCP 2015 \\
+Exposure Category  & D & Figure \ref{fig:exposure-category}  \\
+Gust Factor  & 0.85 &  207A.9.1NSCP 2015 \\
+Terrain Exposure Coefficient $k_{zt}$  & 1.0 &  207A.8.2, NSCP 2015 \\
+Directionality Factor $k_{d}$  & 0.85 & Table 207A.6-1, NSCP 2015 \\
+\hline
+\end{tabular}
+\caption{Wind Load Parameters}
+\label{table-wind}
+\end{center}
+\end{table}
+
+\begin{figure}[htbp!]
+    \includegraphics[scale=0.45]{figure/JBK Wind Map.png}
+    \centering
+    \caption{Wind Map of Site Location}
+    \label{fig:Windmap}
+\end{figure}
+
+\newpage
+\subsubsection{Exposure Category}
+\begin{flushleft}
+The 8 Cardinal Wind Map as shown in Figure \ref{fig:exposure-category} is the basis for the classification of Exposure Category.
+\end{flushleft}
+\begin{figure}[h!]
+    \centering
+    \includegraphics[width=0.5\textwidth]{figure/JBK CARDINAL C2.png}
+    \caption{8 Cardinal Wind Map of \textbf{\projectname}}
+    \label{fig:exposure-category}
+\end{figure}
+
+\subsubsection{Topographic Profile}
+\begin{flushleft}
+The topographic profile, illustrating elevation changes along a specific path and terrain features, is shown in Figure \ref{fig:topo-sections}.
+\end{flushleft}
+
+\begin{figure}[h]
+    \centering
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/JBK NS.png}
+        \caption{N-S Section}
+        \label{fig:ns-section}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{figure/JBK WE.png}
+        \caption{W-E Section}
+        \label{fig:we-section}
+    \end{subfigure}
+    \caption{Topographic Elevations}
+    \label{fig:topo-sections}
+\end{figure}
+
+\newpage
+
+\subsection{Load Case}
+\subsubsection{Static}
+The load cases under static loads for the structural analysis of the \textbf{\projectname} shall adhere to NSCP 2015, as detailed in \ref{staticload}:
+\begin{table}[!h]
+\begin{center}
+\begin{tabular}{l c c c} 
+ \hline
+ Load Description & MIDAS Designation & MIDAS Load Case Type & Self-weight Factor \\
+ \hline
+ Dead load & DL & Dead Load (D) & 1.0   \\
+ Superimposed Dead load & SDL & Dead Load (D) & 0.0   \\
+ Live load & LL & Live Load (L) & 0.0   \\
+ Lateral Earth Pressure & H & Lateral Earth Pressure (H) & 0.0   \\
+ Earthquake load along X & EX & Earthquake (E) & 0.0   \\
+Earthquake load along X + & EX+ & Earthquake (E) & 0.0   \\
+ Earthquake load along X - & EX- & Earthquake (E) & 0.0   \\
+ Earthquake load along Y & EY & Earthquake (E) & 0.0   \\
+  Earthquake load along Y + & EY+ & Earthquake (E) & 0.0   \\
+ Earthquake load along Y - & EY- & Earthquake (E) & 0.0   \\
+ % Earthquake load along X & EX & Earthquake (H) & 0.0   \\
+ % Earthquake (Response Spectra) X & RM & Response Spectrum & 0.0   \\
+ % Earthquake (Response Spectra) Y & RO & Response Spectrum & 0.0   \\
+ % Wind along X+ & WX & Wind (W) & 0.0   \\
+ % Wind along X- & WY & Wind (W) & 0.0   \\
+ % Wind along Y+ & WX & Wind (W) & 0.0   \\
+ % Wind along Y- & WY & Wind (W) & 0.0   \\
+\hline
+\end{tabular}
+\caption{Static Load Case}
+\label{staticload}
+\end{center}
+\end{table}
+
+\subsubsection{Dynamic}
+The load cases under dynamic loads for the structural analysis of the \textbf{\projectname} shall adhere to NSCP 2015, as detailed in \ref{dynamicload}:
+
+\begin{table}[!h]
+\begin{center}
+\begin{tabular}{l c c c} 
+ \hline
+ Load Description & MIDAS Designation & MIDAS Load Case Type & Self-weight Factor \\
+ \hline
+ Response Spectra (Major) & RM & Response Spectrum & 0.0   \\
+ Response Spectra (Orthogonal) & RO & Response Spectrum & 0.0   \\
+\hline
+\end{tabular}
+\caption{Dynamic Load Case}
+\label{dynamicload}
+\end{center}
+\end{table}
+
+\newpage
+\subsection{Load Combination}
+The load cases and load combinations to be in accordance with the NSCP 2015 7th edition.
+
+\subsubsection{Ultimate Load Combinations}
+\begin{flushleft}
+The structure shall be designed using Strength Design or Load and Resistance Factor Design in reference to NSCP 2015 Section 203.3.1 which shall resist the critical effects of the structure.  
+\end{flushleft}
+
+\begin{equation} \label{eq:1}
+1.4D \tag{Equation 203-1}
+\end{equation}
+
+\begin{equation} \label{eq:2}
+1.20D + 1.6L \pm 0.5Lr \tag{Equation 203-2}
+\end{equation}
+
+\begin{equation} \label{eq:4}
+1.20D + 1.0L \pm 1.0W \tag{Equation 203-4}
+\end{equation}
+
+\begin{equation} \label{eq:5}
+1.20D + 1.0L \pm 1.0E \tag{Equation 203-5}
+\end{equation}
+
+\subsubsection{Service Load Combinations}
+The structure shall be designed using Allowable Stress and Allowable Strength Design in reference to NSCP 2015 section 203.3.2 which shall resist the critical effects of the structure.
+
+\begin{equation} \label{eq:8}
+D \tag{Equation 203-8}
+\end{equation}
+
+\begin{equation} \label{eq:12}
+D + (0.6W \mbox{ or } \frac{E}{1.4}) \tag{Equation 203-12}
+\end{equation}
+
+\begin{flushleft}
+where:\\$DL$ - Dead Load \\
+$LL$ - Live Load.\\
+% $f_{1}$ - Live Load Reduction factor\\
+% $H$ -Lateral Earth Pressure \\
+$W$ - Wind Load\\
+$E_x$ - Seismic Load in X-direction\\
+$E_y$ - Seismic Load in Y-direction\\
+$E$ - Seismic Load combining horizontal ($E_h$) and vertical ($E_v$) components, given by:
+
+\begin{quote}
+    \begin{equation*}
+        \hspace{6cm}E = \rho E_h + E_v \quad \tag{NSCP 2015 Eqn. 208-18}
+    \end{equation*}
+
+Where:
+\begin{description}[leftmargin=2cm, style=unboxed]
+    \item[$\rho$] = Reliability/redundancy factor, given by:
+        \begin{equation*}
+            \rho = 2 - \frac{6.1}{r_{\text{max}}\sqrt{A_B}} \quad \tag{NSCP 2015 Eqn. 208-20}
+        \end{equation*}
+
+        
+    \hspace{3.8cm} Use $\rho$ = 1.0
+        
+
+    \item[$E_h$] = The horizontal earthquake load due to base shear. \vspace{1mm}
+    \item[$E_v$] = The load effect from the vertical component of earthquake motion, given by:
+        \begin{equation*}
+            E_v = 0.5 C_a I D \quad \tag{NSCP 2015 Sec. 208}
+        \end{equation*}
+\end{description}
+\end{quote}
+\end{flushleft}
+
+
+\subsubsection{Vertical Seismic Forces}
+
+\begin{justify}
+    In Seismic Zone 4, the design of horizontal cantilever beams shall account for a net upward seismic force, determined as follows:
+\end{justify}
+
+\begin{equation}
+q_E = 0.7 \times C_a \times I \times \text{Unit weight} \times \text{Beam Area}
+\tag{Section 208.6.6, NSCP 2015}
+\label{eq:seismic-cantilever}
+\end{equation}

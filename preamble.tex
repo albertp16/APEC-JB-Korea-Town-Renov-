@@ -1,0 +1,81 @@
+\usepackage[dvipsnames]{xcolor}
+\usepackage[sfdefault]{roboto}
+\usepackage[document]{ragged2e}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage[a4paper, bottom=1.2in, total={7in, 10in}]{geometry}
+\usepackage[final]{pdfpages}
+\usepackage{tablefootnote}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{amsmath}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{subcaption}
+\usepackage{chngcntr}
+\usepackage{titlesec}
+\usepackage{caption}
+\captionsetup{parskip=0pt}
+\captionsetup[sub]{font=small,labelfont=bf,justification=centering,skip=6pt}
+\usepackage{nomencl}
+\usepackage{pdfpages}
+\usepackage{fontawesome5} % For icons
+\usepackage{lastpage} % For total page count
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{multirow}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{eso-pic}
+\usepackage{xcolor}
+\usepackage{float} % for [H]
+\captionsetup[sub]{justification=centering}
+% \usepackage{draftwatermark}
+% \usepackage{xcolor}
+\usetikzlibrary{positioning}
+
+\usepackage{graphicx}
+\usepackage{subcaption}
+
+% Watermark
+% \SetWatermarkText{Advance Copy}
+% \SetWatermarkScale{0.5}
+% \colorlet{mywatercolor}{gray!20}
+% \SetWatermarkColor{mywatercolor}
+
+% \SetWatermarkText{ADVANCE COPY}      % Set the watermark text
+% \SetWatermarkScale{0.5}         % Adjust scale (size) of the watermark
+% \SetWatermarkAngle{45}        % Set the rotation angle (optional)
+% \SetWatermarkColor[gray]{0.9}  % Set a light gray color for transparency
+
+\makenomenclature
+
+% Fancy Header/Footer
+\pagestyle{fancy}
+% \fancyhead[L]{\footnotesize Structural Report of \projectname \\ \textit{\projectaddress} \\  }
+\fancyhead[L]{} % Explicitly empty
+\fancyhead[C]{} % Explicitly empty
+\fancyhead[R]{} % Explicitly empty
+\fancyfoot[C]{\color{ForestGreen} \footnotesize
+\textbf{ALBERT PAMONAG ENGINEERING CONSULTANCY}\\
+Unit 510, 5th Floor, EEC Building, Bayani Road, Western Bicutan, Taguig City\\ 
+\faPhone\ +63.917.899.6340 \quad \faEnvelope\ albert@apeconsultancy.net \\
+Page \thepage\ of \pageref{LastPage}} % Includes total pages
+\renewcommand{\headrulewidth}{0pt}
+
+% Section Settings
+\setcounter{secnumdepth}{4}
+\titleformat{\paragraph}{\normalfont\normalsize\bfseries}{\theparagraph}{1em}{}
+\titlespacing*{\paragraph}{0pt}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+\counterwithin{table}{section}
+\counterwithin{figure}{section}
+
+% \usepackage{draftwatermark}
+% \SetWatermarkText{\textsf{PRELIMINARY COPY}}
+% \SetWatermarkScale{0.6}
+% \SetWatermarkAngle{45}
+% \SetWatermarkColor[gray]{0.85}
+
