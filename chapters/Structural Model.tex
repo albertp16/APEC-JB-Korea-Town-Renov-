@@ -1,0 +1,122 @@
+% \newpage
+\section{Structural Model}
+\begin{justify}
+    The structural model shown in Figure \ref{fig:structural-model} was modeled and analyzed using Midas Gen software. 
+\end{justify}
+
+
+\begin{figure}[!h]
+\includegraphics[scale=0.7]{figure/jb-ktown/model.png}
+\centering
+\caption{Structural Model of \textbf{\projectname}}
+\label{fig:structural-model}
+\end{figure}
+
+\newpage
+\subsection{Non-linear Time History Analysis}
+% \subsubsection{Ground Motion}
+\subsubsection{Model Assignment}
+\begin{justify}
+Beams are modeled using lumped plastic hinges to represent concentrated inelastic rotations at member ends, while columns are modeled using fiber sections to capture distributed plasticity and axial force–bending interaction across the section. This modeling approach is consistent with nonlinear modeling practices recommended in the NEHRP Seismic Design Technical Brief No. 4 for beam-column elements in performance-based seismic analysis (NIST GCR 10-917-5)    
+\end{justify}
+
+\begin{figure}[!h]
+\includegraphics[scale=0.5]{figure/idealized Modeling.png}
+\centering
+\caption{Idealized Modeling}
+\label{fig:ideal-model-pbd}
+\end{figure}
+
+
+\begin{table}[h]
+    \caption{Hinge Properties}
+    \centering
+    \begin{tabular}{ccc}
+        \hline
+        Element & Properties & Remarks \\
+        \hline
+        Beam & Plastic Lumped &  Kinematic Hardening\\
+        Column & Fiber &  \\
+        \hline
+    \end{tabular}
+
+    \label{tab:hinge_properties}
+\end{table}
+
+% \subsection{Inelastic Model Type}
+\subsubsection{Inelastic Model Type}
+\begin{table}[h]
+\caption{Assigned Inelastic Model Type}
+    \centering
+    \begin{tabular}{ccc}
+        \hline
+        Material & Hystersis Model & Remarks \\
+        \hline
+        Concrete & Manders &  \\
+        Reinforcement & Park &  \\
+        \hline
+    \end{tabular}
+    
+    \label{tab:seismic_diag_drift_ratio}
+\end{table}
+\begin{justify}
+The plastic hinge was used Simplified Model using Kinematic Hardening.     
+\end{justify}
+
+
+
+% \begin{table}[h]
+%     \caption{Applied Sections and Reinforcement in Model}
+%     \centering
+%     \resizebox{\textwidth}{!}{%
+%     \begin{tabular}{c c c c}
+%         \hline
+%         Mark  & Section Size (mm) & Longitudinal Reinforcement%
+% \setcounter{footnote}{0}%
+% \tablefootnote{The projected rebar layout was obtained using a Profometer Rebar Scanner.} & Transverse Reinforcement%
+% \setcounter{footnote}{1}%
+% \tablefootnote{Same note as \textit{1}.} \\
+%         \hline
+%         C1 & 400 X 500 & 18-20mm & 12mm @ End; Rest @ 200mm spacing\\
+%         B1 & 360 X 650 & Top: 5-25mm, Bot: 5-25mm & 12mm @ End; Rest @ 200mm spacing\\
+%         B2 & 350 X 500 & Top: 5-25mm, Bot: 5-25mm & 12mm @ End; Rest @ 200mm spacing\\
+%         B3 & 240 X 440 & Top: 3-20mm, Bot: 3-20mm & 12mm @ End; Rest @ 200mm spacing\\
+%         W6x9 & 152 × 152 × 4.8 mm & (Not applicable for steel section) & (Not applicable for steel section)  \\
+
+%         \hline
+%     \end{tabular}%
+%     }
+%     \label{tab:main-section}
+% \end{table}
+
+
+% \newpage
+
+% \subsection{New Mezzanine (Lightweight) Floor}
+% \begin{justify}
+%     Figure \ref{fig:mez-model} shows the structural model of the proposed mezzanine steel system.
+% \end{justify}
+
+% \begin{table}[h]
+%     \caption{Mezzanine Steel Frame System and Foundation}
+%     \centering
+%     \begin{tabular}{cc}
+%         \hline
+%         Mark & Section Size \\
+%         \hline
+%         Steel Column & W10x33 \\
+%         Steel Beam & W16x40 \\
+%         C-channel & C4x4.5 \\
+%         Foundation & 800x800x400mm\\
+%         \hline
+%     \end{tabular}
+    
+%     \label{tab:mez-section}
+% \end{table}
+
+% \begin{figure}[!h]
+% \includegraphics[scale=0.60]{figure/jb-lipa-mez-model.png}
+% \centering
+% \caption{Proposed Mezzanine Steel System}
+% \label{fig:mez-model}
+% \end{figure}

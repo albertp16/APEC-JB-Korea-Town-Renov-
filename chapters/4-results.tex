@@ -1,0 +1,463 @@
+
+\newpage
+\section{Results}
+
+\subsection{Seismic Results}
+
+\begin{justify}
+The seismic results are presented in the table below. For comparison, the equivalent lateral force procedure earthquake is reported together with the dynamic analysis results.
+\end{justify}
+
+
+\begin{table}[h]
+    \centering
+    \caption{Seismic Evaluation}
+    \begin{tabular}{cccc}
+    \hline
+    Seismic Results & X-Direction & Y-Direction&Remark\\
+    \hline
+    Period (Static) & 0.2574 sec &  0.2574  sec \\    
+    Period (Dynamic) & 0.4465 sec & 0.4465 sec \\ 
+    Damping Ratio & 5\% & 5\% &\\
+    Higher Mode (X)  & 79.84\%  & - & 3rd Mode\\
+    Higher Mode (Y) & - & 48.77\% & 6th Mode\\
+    Seismic Base Shear (ELF) &  249.59363 kN &  249.59363 kN  & \\
+    Seismic Base Shear (Dynamic)  & 261.45 kN & 243.64 kN &\\
+        Scale Factor & 1.00 & 1.02  \\
+    \hline
+    \end{tabular}
+    \label{tab:seismic_results}
+\end{table}
+
+\begin{figure}[!h]
+     \centering
+     \begin{subfigure}[h]{0.3\textwidth}
+         \centering
+             \includegraphics[width=\textwidth]{figure/jb-ktown/mode-1.png}
+         \caption{Mode 1}
+         \label{fig:results-mode-1}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[h]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{figure/jb-ktown/mode-2.png}
+         \caption{Mode 2}
+         \label{fig:results-mode-2}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[h]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{figure/jb-ktown/mode-3.png}
+         \caption{Mode 3}
+         \label{fig:results-mode-3}
+     \end{subfigure}
+        \caption{Vibration Mode Shape (3D)}
+        \label{fig:mode-shapes}
+\end{figure}
+
+\begin{figure}[!h]
+     \centering
+     \begin{subfigure}[h]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{figure/jb-ktown/mode-1-plan.png}
+         \caption{Mode 1}
+         \label{fig:results-mode-1}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[h]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{figure/jb-ktown/mode-2-plan.png}
+         \caption{Mode 2}
+         \label{fig:results-mode-2}
+     \end{subfigure}
+     \hfill
+     \begin{subfigure}[h]{0.3\textwidth}
+         \centering
+         \includegraphics[width=\textwidth]{figure/jb-ktown/mode-3-plan.png}
+         \caption{Mode 3}
+         \label{fig:results-mode-3}
+     \end{subfigure}
+        \caption{Vibration Mode Shape (Plan)}
+        \label{fig:mode-shapes-plan}
+\end{figure}
+
+\newpage
+\subsubsection{Seismic Story Drift}
+\begin{justify}
+Seismic story drift and lateral displacement were evaluated using the results of the Nonlinear Time History Analysis. A story drift limit of 2.5\% was adopted in accordance with NSCP 2025 for the Design Basis Earthquake (DBE).
+\end{justify}
+
+    \begin{figure}[!h]
+    \includegraphics[scale=0.05]{figure/StoryDisplacement.png}
+    \centering
+    \caption{Lateral Displacment Plot}
+    \label{fig:ideal-model-pbd}
+    \end{figure}
+    
+    \begin{figure}[!h]
+    \includegraphics[scale=0.6]{figure/7_th_drift_plot.png}
+    \centering
+    \caption{Drift Ratio}
+    \label{fig:ideal-model-pbd}
+    \end{figure}
+
+% \begin{figure}[!ht]
+%     \centering
+%     \begin{subfigure}{0.3\textwidth}
+%         \includegraphics[width=\textwidth]{figure/jb-ktown/dis-x.png}
+%         \caption{Displacement at X}
+%         \label{fig:displacment_x}
+%     \end{subfigure}%
+%     \hspace{0.05\textwidth} % Added space between subfigures
+%     \begin{subfigure}{0.3\textwidth}
+%         \includegraphics[width=\textwidth]{figure/jb-ktown/dis-y.png}
+%         \caption{Displacement at Y}
+%         \label{fig:displacment_y} 
+%     \end{subfigure}
+%     \caption{Building Displacement of the \textbf{\projectname}}
+%     \label{fig:combined_displacment}
+% \end{figure}
+
+% \begin{justify}
+% All seismic story drifts were obtained directly from MIDAS and expressed in terms of 1/x, where x is the reciprocal of the story drift ratio. The tolerable drift was calculated and reduced by the amplification for inelastic drift which is 0.7R.   
+% \end{justify}
+
+% \begin{figure}[!ht]
+%     \centering
+%     \begin{subfigure}{0.35\textwidth}
+%         \includegraphics[width=\textwidth]{figure/jb-ktown/drift-x.png}
+%         \caption{Drift Ratio at X}
+%         \label{fig:drift_ratio_x}
+%     \end{subfigure}%
+%     \hspace{0.05\textwidth} % Added space between subfigures
+%     \begin{subfigure}{0.35\textwidth}
+%         \includegraphics[width=\textwidth]{figure/jb-ktown/drift-y.png}
+%         \caption{Drift Ratio at Y}
+%         \label{fig:drift_ratio_y} 
+%     \end{subfigure}
+%     \caption{Drift Ratio of the \textbf{\projectname}}
+%     \label{fig:combined_drift}
+% \end{figure}
+
+    
+% \begin{figure}[!ht]
+%     \centering
+%     \begin{subfigure}{0.35\textwidth}
+%         \includegraphics[width=\textwidth]{figure/jb-ktown/drift-x-rs.png}        \caption{Drift Ratio at X}
+%         \label{fig:drift_ratio_x}
+%     \end{subfigure}%
+%     \hspace{0.05\textwidth} % Added space between subfigures
+%     \begin{subfigure}{0.35\textwidth}
+%         \includegraphics[width=\textwidth]{figure/jb-ktown/drift-y-rs.png}
+%         \caption{Drift Ratio at Y}
+%         \label{fig:drift_ratio_y} 
+%     \end{subfigure}
+%     \caption{Drift Ratio (Response Spectrum) from MIDAS GEN}
+%     \label{fig:combined_drift_rs}
+% \end{figure}
+
+
+% \subsubsection{Evaluation of the Drift}
+% Based on Figure \ref{fig:combined_drift}, the maximum drift ratio in both directions exceed the allowable drift limit of 0.020.
+
+\newpage
+\subsection{Building Irregularity Check}
+\begin{justify}
+The following checks were performed to evaluate the lateral force resisting system in terms of vertical and horizontal irregularities with reference to NSCP Section 208.4.5. The summary of the building irregularity check is tabulated in Table \ref{table-irreg-vertical} and Table \ref{table-irreg-horizontal}.
+\end{justify}
+
+
+
+\begin{table}[!h]
+\begin{center}
+\caption{Summary of Vertical Irregularity}
+\begin{tabular}{l c c} 
+\hline
+Description & Assessment & Reference \\
+\hline
+Stiffness Irregularity (Soft Story) & \colorbox{Green}{OK} & See Section \ref{section-soft-story}\\
+Mass Irregularity & \colorbox{Green}{OK} & See Section \ref{section-mass-irregularity} \\
+Vertical Geometric Irregularity & \colorbox{Green}{OK}  &  See Section \ref{section-vertical-geometric} \\
+In-Plane Discontinuity & \colorbox{Green}{OK}  &  See Section \ref{section-discontinuity-vertical} \\
+Discontinuity in Capacity (Weak Story) & \colorbox{Green}{OK} & See Section \ref{section-weak-story}  \\ 
+\hline
+\end{tabular}
+
+\label{table-irreg-vertical}
+\end{center}
+\end{table}
+
+
+\subsubsection{Vertical Irregularity}
+\paragraph{Soft Story}
+\label{section-soft-story}
+A soft story is present if the lateral stiffness is less than 70\% of that in the story above or less than 80\% of the average stiffness of the three stories above. The lateral stiffness is dependent on the material properties and dimensions of frame columns. \textbf{Stiffness Irregularity is NOT OBSERVED.}
+
+\begin{figure}[htbp!]
+    \centering
+    \begin{subfigure}{0.8\textwidth}
+        \centering
+        \includegraphics[scale=0.55]{figure/jb-ktown/soft-x.png}
+        \caption{Soft Story Results (X-direction) from MIDAS GEN}
+        \label{fig:soft-x}
+    \end{subfigure}
+    % \hfill
+    \vspace{1cm}
+    
+    \begin{subfigure}{0.8\textwidth}
+        \centering
+        \includegraphics[scale=0.55]{figure/jb-ktown/soft-y.png}
+        \caption{Soft Story Results (Y-direction) from MIDAS GEN}
+        \label{fig:soft-y}
+    \end{subfigure}
+
+    
+    \caption{Soft Story Results from MIDAS GEN}
+    \label{fig:structural-soft}
+\end{figure}
+
+
+
+\newpage
+\paragraph{Mass Irregularity}
+\label{section-mass-irregularity} 
+\begin{justify}
+This irregularity exists if the effective mass of any story is more than 150\% of the effective mass of an adjacent story. This excludes a roof story that is lighter than the floor below. \textbf{Mass irregularity is NOT OBSERVED.}   
+\end{justify}
+
+
+\begin{figure}[!h]
+\centering
+\includegraphics[scale=0.6]{figure/jb-ktown/mass.png}
+\caption{Mass Story Results from MIDAS GEN}
+\label{fig:structural-mass}
+\end{figure}
+
+\paragraph{Vertical Geometric Irregularity} 
+\label{section-vertical-geometric}
+
+\begin{justify}
+This irregularity is considered to be present if the horizontal dimension of the lateral-force-resisting system in any story is more than 130\% of that in an adjacent story. \textbf{This Irregularity is NOT OBSERVED.}
+\end{justify}
+
+% \begin{table}[!h]
+% \begin{center}
+% \caption{Vertical Geometry}
+% \begin{tabular}{l c c c c} 
+% \hline
+%  Elevation & b & B & 1.3 * b & B $>$ 1.3b? \\
+%  \hline
+%     % Front & $\pm 17.57 $ & $\pm 17.57$ & $\pm 22.84$ & No\\
+%     Left & $\pm 7.9$ & $\pm 15.6$ & $\pm 10.27$ & Yes\\
+% \hline
+% \end{tabular}
+
+% \label{table-irreg-diaphragm}
+% \end{center}
+% \end{table}
+
+
+% \begin{figure}[!ht]
+%     \centering
+%     % \begin{subfigure}{0.35\textwidth}
+%     %     \includegraphics[width=\textwidth]{figure/ck carriedo/vertical-1.png}
+%     %     \caption{Front Elevation}
+%     %     \label{fig:geometric_x}
+%     % \end{subfigure}%
+%     % \hspace{0.05\textwidth} % Added space between subfigures
+%     \begin{subfigure}{0.5\textwidth}
+%         \includegraphics[width=\textwidth]{figure/jb-ktown/vertical-geom.png}
+%         \caption{Left Elevation}
+%         \label{fig:geometric_y} 
+%     \end{subfigure}
+% \caption{Vertical Geometry of \textbf{\projectname}}
+%     \label{fig:vertical_geometry}
+% \end{figure}
+
+% \newpage
+
+
+\paragraph{In-Plane Discontinuity in Vertical Lateral Force Resisting Element}
+\label{section-discontinuity-vertical}
+
+\begin{justify}
+This occurs when an in-plane offset of lateral resisting element is greater than the length of those elements. \textbf{This Irregularity is NOT OBSERVED.}
+\end{justify}
+
+
+\paragraph{Weak Story}
+\label{section-weak-story}
+
+\begin{justify}
+This irregularity is present if the story strength is less than 80\% of that in
+the story above. \textbf{This Irregularity is NOT OBSERVED.}
+\end{justify}
+
+
+\begin{figure}[!h]
+\includegraphics[scale=0.6]{figure/jb-ktown/weak.png}
+\centering
+\caption{Weak Story Results from MIDAS GEN}
+\label{fig:structural-weak}
+\end{figure}
+
+
+
+\newpage
+\subsubsection{Horizontal Irregularity}
+\begin{table}[!h]
+\begin{center}
+\caption{Summary of Horizontal Irregularity}
+\begin{tabular}{l c c} 
+\hline
+Description & Assessment & Reference \\
+\hline
+Torsional Irregularity  & \colorbox{Red}{EXISTS} & Section \ref{section-torsional-irregularity}\\
+Re-Entrant Corner & \colorbox{Green}{OK} & Section \ref{reentrant-corners} \\
+Diaphragm Discontinuity & \colorbox{Green}{OK} &  Section \ref{diaphragm-discontinuity}  \\
+Out-of-Plane Offsets  & \colorbox{Green}{OK} &  Section \ref{plane-offsets} \\
+Non-Parallel Systems & \colorbox{Green}{OK}  & Section \ref{parallel-systems} \\ 
+\hline
+\end{tabular}
+
+\label{table-irreg-horizontal}
+\end{center}
+\end{table}
+
+
+
+\paragraph{Torsional Irregularity} 
+\label{section-torsional-irregularity}
+\begin{justify}
+This is present if the maximum story drift computed, including accidental torsion, at one end of the structure transverse to an axis is more than 1.2 times the average of the story drifts of the two ends of the structure.
+\begin{equation}
+    \frac{\text{Maximum Displacement}}{\text{Average Displacement}} > 1.2
+    \quad \text{(NSCP 2015 Sec. 208.7.2.7)}
+\end{equation}
+Shown below are the MIDAS results for point displacement and drift (Figure \ref{fig:structural-torsion-x}). The nodes used are the endpoints of each face of the structure. \textbf{This Irregularity is OBSERVED.}  
+\end{justify}
+
+
+
+\begin{figure}[htbp!]
+\includegraphics[scale=0.65]{figure/jb-ktown/torsional-x.png}
+\centering
+\caption{Torsional Irregularity Results (X-direction) from MIDAS GEN}
+\label{fig:structural-torsion-x}
+\end{figure}
+
+\begin{figure}[!h]
+\includegraphics[scale=0.65]{figure/jb-ktown/torsional-y.png}
+\centering
+\caption{Torsional Irregularity Results (Y-direction) from MIDAS GEN}
+\label{fig:structural-torsion-y}
+\end{figure}
+
+\newpage
+
+\paragraph{Re-entrant Corners} 
+\label{reentrant-corners}
+\begin{justify}
+Plan configurations of a structure and its lateral system contains this irregularity where both projections of the structure beyond a re-entrant corner are greater than 15\% of the plan dimension in the given direction. \textbf{This Irregularity is NOT OBSERVED.}
+\end{justify}
+
+
+% \label{section-reentrant-corners}
+% \begin{table}[!h]
+% \begin{center}
+% \caption{Re-entrant Corners Irregularity Check}
+% \begin{tabular}{c c c c c c c} 
+% \hline
+% \multirow{2}{*}{Designation} & \multirow{2}{*}{Width B (m)} & \multirow{2}{*}{Width A (m)} & \multirow{2}{*} {b (m)} & \multirow{2}{*}{a (m)} & b/0.15B & a/0.15A \\
+%   &  &  & & & X  & Y  \\
+% \hline
+% 1 & $\pm9$ & $\pm17$ & $\pm2$ & $\pm14$ & not ok  & not ok \\
+% % 2 & $\pm39$ & $\pm34$ & $\pm20$ & $\pm13$ & ng & ng \\
+% \hline
+% \end{tabular}
+
+% \label{table-vertical-check}
+% \end{center}
+% \end{table}
+
+% \begin{figure}[htbp!]
+%     \centering
+%     \begin{subfigure}{0.8\textwidth}
+%         \centering
+%         \includegraphics[scale=0.4]{figure/mi-olympia-reentrant1.png}
+%         \label{fig:reentrant-x}
+%     \end{subfigure}
+%     \hfill
+%     % \vspace{1cm}
+%     \begin{subfigure}{0.8\textwidth}
+%         \centering
+%         \includegraphics[scale=0.4]{figure/mi-olympia-reentrant2.png}
+%         \label{fig:reentant-y}
+%     \end{subfigure}
+
+%     \caption{Re-entrant Corner Check}
+%     \label{fig:structural-soft}
+% \end{figure}
+
+% \newpage
+% \begin{figure}[!ht]
+%     \centering
+%     \begin{subfigure}{0.6\textwidth}
+%         \includegraphics[width=\textwidth]{dynamic/jb-baclaran-reentrant-2nd.png}
+%         \caption{Second Floor}
+%         \label{fig:Second Floor}
+%     \end{subfigure}%
+%     \hspace{0.05\textwidth}
+%     \begin{subfigure}{0.6\textwidth}
+%         \includegraphics[width=\textwidth]{dynamic/jb-baclaran-reentrant-3rd.png}
+%         \caption{Third Floor Plan}
+%         \label{fig:Roof Plan} 
+%     \end{subfigure}
+%     \caption{Re-entrant Corner Check}
+%     \label{fig:structural-reentrant}
+% \end{figure}
+
+\paragraph{Diaphragm Discontinuity}
+\label{diaphragm-discontinuity}
+\begin{justify}
+This is present when abrupt discontinuities in diaphragms, including cut-outs or openings, are greater than 50\% of the gross enclosed area, or changes in stiffness of more than 50\% from one story to the next. \textbf{This Irregularity is NOT OBSERVED.}
+\end{justify}
+
+% \begin{table}[!h]
+% \begin{center}
+% \caption{Diaphragm Discontinuity}
+% \begin{tabular}{c c c c c} 
+% \hline
+%  Story & Gross Area (sq.m) & 50\% of Gross Area (sq.m) & Open Area (sq.m) & Ratio \\
+% & X & 0.5X & Y & Y/(0.5X)\\
+%  \hline
+%  % Mez & $\pm$ 2.82 & $\pm$ 1.41 & $\pm$ 0.11 & 0.08\\
+%  % 2F & $\pm$ 720 & $\pm$ 360 & $\pm$ 172.31 & 0.5\\
+% % 3F & $\pm$ 714 & $\pm$ 357 & $\pm$ 136 & 0.38\\
+% RF & $\pm$ 151 & $\pm$ 75 & $\pm$ 143 & 1.89\\
+% \hline
+% \end{tabular}
+% \label{table-irreg-diaphragm}
+% \end{center}
+% \end{table}
+
+% \newpage
+\paragraph{Out-of-Plane Offsets}
+\label{plane-offsets}
+\begin{justify}
+This is described as discontinuities in a lateral-force path, such as out-of-plane offsets of the vertical elements such as transfer girders and cantilever girders which is present on \textbf{\projectname}. \textbf{This irregularity is NOT OBSERVED.}
+\end{justify}
+
+% \begin{figure}[htbp!]
+% \includegraphics[scale=0.4]{figure/jb-ktown/planted.png}
+% \centering
+% \caption{Planted Columns on Structure}
+% \label{fig:planted-columns}
+% \end{figure}
+
+\paragraph{Non-Parallel Systems}
+\label{parallel-systems}
+\begin{justify}
+It was observed that lateral elements and lines are parallel from each other, therefore the structure is regular in terms of this criteria. \textbf{This Irregularity is NOT OBSERVED.}
+\end{justify}
+
